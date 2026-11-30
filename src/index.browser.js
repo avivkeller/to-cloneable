@@ -67,7 +67,9 @@ export const toCloneable = create({
     "WebAssembly.RuntimeError": "",
     "WebAssembly.SuspendError": ""
   },
-  "remove": [],
+  "remove": [
+    "PublicKeyCredential"
+  ],
   "plain": [],
   "walks": {
     "AggregateError": [
