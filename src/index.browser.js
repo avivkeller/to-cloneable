@@ -27,7 +27,6 @@ export const toCloneable = create({
     "EncodedVideoChunk": "byteLength",
     "Error": "",
     "EvalError": "",
-    "FencedFrameConfig": "",
     "File": "size",
     "FileList": "length",
     "Float16Array": "buffer",
@@ -65,9 +64,12 @@ export const toCloneable = create({
     "WebAssembly.LinkError": "",
     "WebAssembly.Module": "",
     "WebAssembly.RuntimeError": "",
-    "WebAssembly.SuspendError": ""
+    "WebAssembly.SuspendError": "",
+    "WebTransportError": "code"
   },
-  "remove": [],
+  "remove": [
+    "PublicKeyCredential"
+  ],
   "plain": [],
   "walks": {
     "AggregateError": [
